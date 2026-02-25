@@ -1,3 +1,5 @@
+<meta name="robots" content="noindex, nofollow">
+
 <style>
   body { max-width: 800px; margin: 0 auto; padding: 40px 20px; font-family: sans-serif; line-height: 1.8; color: #333; }
   h1 { border-bottom: 2px solid #333; padding-bottom: 10px; }

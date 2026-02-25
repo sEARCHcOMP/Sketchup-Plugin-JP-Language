@@ -1,3 +1,5 @@
+<meta name="robots" content="noindex, nofollow">
+
 <style>
   body {
     max-width: 900px;

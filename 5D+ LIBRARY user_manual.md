@@ -1,3 +1,5 @@
+<meta name="robots" content="noindex, nofollow">
+
 # 5D+ LIBRARY - ユーザーマニュアル
 
 ## はじめに (Introduce)
